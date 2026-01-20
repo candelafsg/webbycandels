@@ -1,0 +1,8 @@
+<svg width="8" height="26" viewBox="0 0 8 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="8" y1="0.5" x2="-4.99559e-08" y2="0.499999" stroke="var(--secondary)"/>
+<line x1="8" y1="24.5385" x2="-5.19541e-08" y2="24.5385" stroke="var(--secondary)"/>
+<line x1="0.5" y1="0.961548" x2="0.499999" y2="25" stroke="var(--secondary)"/>
+<line x1="7" y1="3.5" x2="3.00001" y2="3.5" stroke="var(--secondary)"/>
+<line x1="7" y1="21.7692" x2="3.00001" y2="21.7692" stroke="var(--secondary)"/>
+<line x1="3.5" y1="3.7308" x2="3.5" y2="22" stroke="var(--secondary)"/>
+</svg>

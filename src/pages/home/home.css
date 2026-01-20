@@ -1,0 +1,25 @@
+
+
+.mainHome{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 100dvh;
+}
+
+
+.homeTitle{
+    font-size: 11vw;
+}
+
+
+.homeButton{
+    position: fixed;
+    bottom: 20%;
+}
+
+
+

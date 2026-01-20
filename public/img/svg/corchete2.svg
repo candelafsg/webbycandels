@@ -1,0 +1,8 @@
+<svg width="8" height="26" viewBox="0 0 8 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line y1="-0.5" x2="8" y2="-0.5" transform="matrix(1 -7.64949e-08 -9.99117e-08 -1 0 0)" stroke="var(--secondary)"/>
+<line y1="-0.5" x2="8" y2="-0.5" transform="matrix(1 -7.35528e-08 -1.03908e-07 -1 0 24.0385)" stroke="var(--secondary)"/>
+<line y1="-0.5" x2="24.0385" y2="-0.5" transform="matrix(4.54598e-08 1 1 -4.20301e-08 8 0.961548)" stroke="var(--secondary)"/>
+<line y1="-0.5" x2="3.99999" y2="-0.5" transform="matrix(1 -1.29453e-07 -5.90386e-08 -1 1 3)" stroke="var(--secondary)"/>
+<line y1="-0.5" x2="3.99999" y2="-0.5" transform="matrix(1 -1.118e-07 -6.83605e-08 -1 1 21.2692)" stroke="var(--secondary)"/>
+<line y1="-0.5" x2="18.2692" y2="-0.5" transform="matrix(5.06132e-08 1 1 -3.77506e-08 5 3.7308)" stroke="var(--secondary)"/>
+</svg>
